@@ -418,8 +418,10 @@ categories:
     os:
     - name: "Windows"
     short_description:
-      "Browser-based sustain loop editor for single-note WAV files.
-      The free preview exports up to six WAVs per batch with an optional SFZ map."
+      "Sustain loop editor for single-note WAVs on the web and Windows.
+      Requires an account. Free exports cover six distinct source WAVs per
+      UTC calendar month and single-sample SFZ maps. Multi-sample mapping
+      requires a paid license."
 
 - name: "Automappers"
   applications:
