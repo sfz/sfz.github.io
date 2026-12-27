@@ -411,6 +411,16 @@ categories:
       produce music loops, analyze, record, batch convert. Supports VST plugins,
       ASIO driver, multichannel wav files, real time effect processing."
 
+  - name: "ToneSeam"
+    author: "Nimlark"
+    license: "Custom"
+    url: "https://toneseam.com/"
+    os:
+    - name: "Windows"
+    short_description:
+      "Browser-based sustain loop editor for single-note WAV files.
+      The free preview exports up to six WAVs per batch with an optional SFZ map."
+
 - name: "Automappers"
   applications:
 
