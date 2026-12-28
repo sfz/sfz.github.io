@@ -6,7 +6,7 @@ opcode_name: "egN_ampeg"
 
 Generate a standard ADSR shape FlexEG envelope
 
-```sfz
+```sfz-play
 <region>
 sample=*sine
 

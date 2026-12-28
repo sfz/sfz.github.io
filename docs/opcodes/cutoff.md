@@ -36,9 +36,9 @@ resonance2=3
 If you just want to test how cutoff modulations work, here is a simple example
 using ARIA extended SFZ2 syntax for the `<control>` header,
 with all notes at all velocities playing the same tone
-and cutoff controlled by MIDI CC1:
+and cutoff controlled by MIDI CC1. Try playing some notes and moving the Cutoff slider:
 
-```sfz
+```sfz-play
 <control>
 set_hdcc1=1 label_cc1=Cutoff
 

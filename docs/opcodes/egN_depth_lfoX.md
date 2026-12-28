@@ -7,7 +7,7 @@ opcode_name: "egN_depth_lfoX"
 
 Modulate the scale of lfo1's effect on cutoff and pan, from 0% to 200%, over the course of 4 seconds:
 
-```sfz
+```sfz-play
 <region>
 sample=*saw
 cutoff=800

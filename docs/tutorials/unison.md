@@ -287,9 +287,9 @@ common in synthesizers, and can also be helpful when trying to turn solo
 instrument samples into a small section. Detune can even be used by itself
 to create multiple voices, and this is an especially viable approach for
 synthesizers. The amount of detune, as well as width, can be modulated. Here
-is an example of a saw oscillator with seven voices.
+is an example of a saw oscillator with seven voices. Play some notes and try moving the CC100 (detune) and CC101 (width) sliders:
 
-```sfz
+```sfz-play
 <region>sample=*saw
 <region>pitch_oncc100=20 pan_oncc101=100 sample=*saw
 <region>pitch_oncc100=-20 pan_oncc101=-100 sample=*saw

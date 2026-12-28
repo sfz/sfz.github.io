@@ -15,13 +15,13 @@ real recording, and the clarity and definition of the originally pitched sample.
 This could be done using the [tune] opcode, though [transpose] is likely
 more convenient.Here is a very simple example using a single floor tom sample:
 
-```sfz
+```sfz-play
 <region>
-sample=Rack_Tom.wav
+sample=drums/toms/rack_tom.ogg
 
 <region>
 transpose=-12
-sample=Rack_Tom.wav
+sample=drums/toms/rack_tom.ogg
 ```
 
 If the sample maps are modularized using [#include] statements,

@@ -19,13 +19,13 @@ triggered by the MIDI CC message whether any keys are pressed or not.
 
 ## Examples
 
-```sfz
+```sfz-play
 <region> sample=*sine lokey=72 hikey=84
 ```
 
 As with the [key] opcode, the values can also be MIDI note names:
 
-```sfz
+```sfz-play
 <region> sample=*sine lokey=c5 hikey=c6
 ```
 

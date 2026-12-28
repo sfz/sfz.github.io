@@ -9,7 +9,7 @@ Negative cents are supported, which effects the start pitch of the region. For e
 
 ## Example:
 
-```sfz
+```sfz-play
 <region> sample=*sine
 
 lfo1_freq=2 // frequency of the LFO in hertz, (2 oscillations per second)

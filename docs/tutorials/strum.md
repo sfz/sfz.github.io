@@ -6,12 +6,12 @@ Strumming can be difficult to produce with samples. SFZ does have some capabilit
 Creating a strum is basically triggering several single-string samples with some of them delayed slightly.
 Similar but even simpler is a drum flam, which is two drum hits in rapid succession.
 
-```sfz
+```sfz-play
 <region>
-sample=snare1.wav
+sample=drums/snare/snare1.ogg
 <region>
 delay=0.03
-sample=snare2.wav
+sample=drums/snare/snare2.ogg
 ```
 ## Basic Guitar Chord Strum
 Here is how an open E major chord could be triggered with a single key:

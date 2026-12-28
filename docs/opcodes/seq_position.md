@@ -52,9 +52,9 @@ Some players also match velocity ranges for each step in the sequence, which
 can cause problems when the sequence steps do not have the same velocity
 layer split points. For example, this can produce occasional silence, depending
 on the velocity of incoming MIDI notes, the velocity of the previous MIDI note,
-and the current point in the sequence:
+and the current point in the sequence. Try playing key 48 (C3) repeatedly with different velocities:
 
-```sfz
+```sfz-play
 <global>
 seq_length=2
 key=48
@@ -74,7 +74,7 @@ not possible to make the layer split points match then.
 
 In those players, this is a workaround:
 
-```sfz
+```sfz-play
 <global>
 seq_length=2
 key=48

@@ -239,31 +239,31 @@ SFZ opcodes set under headers within an included file will be in effect until en
 higher level. For example, let's say a snare drum sample map contains one-shot samples under `<region>` headers and also
 multisampled hits under a `<group>` header later in the file, and this file is called snare_map.sfz.
 
-```sfz
+```sfz-play
 <region>
 key=37
-sample=Sidestick.wav
+sample=drums/percussion/sidestick.ogg
 <region>
 key=39
-sample=Off_center.wav
+sample=drums/percussion/off_center.ogg
 <region>
 key=40
-sample=Rimshot.wav
+sample=drums/percussion/rimshot.ogg
 <group>
 key=38
 seq_length=4
 <region>
 seq_position=1
-sample=Center_rr1.wav
+sample=drums/percussion/center_rr1.ogg
 <region>
 seq_position=2
-sample=Center_rr2.wav
+sample=drums/percussion/center_rr2.ogg
 <region>
 seq_position=3
-sample=Center_rr3.wav
+sample=drums/percussion/center_rr3.ogg
 <region>
 seq_position=4
-sample=Center_rr4.wav
+sample=drums/percussion/center_rr4.ogg
 ```
 
 If we want to put snare controls which apply to all those, this would work:

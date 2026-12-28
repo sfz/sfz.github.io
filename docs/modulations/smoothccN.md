@@ -9,7 +9,9 @@ While SFZv2 does not limit the targets for smoothing in the spec, currently ARIA
 
 ## Examples
 
-```
+Play a note and move the CC27 slider to hear the smoothed pitch changes:
+
+```sfz-play
 <region>
 sample=*sine
 pitch_oncc27=1200

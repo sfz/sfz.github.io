@@ -1,12 +1,9 @@
 ---
 title: "Pitch LFO Examples"
 ---
-Just copy the following in your preferred text editor.
-We also have a section in the [tools page] listing some text editor's
-SFZ syntax highlighting add-ons.
-Add to your own SFZ to spice up your instruments:
+The examples below can be played directly in your browser. Press Start or use your computer keyboard to play notes, and move the mod wheel (CC1) slider to hear the pitch modulation.
 
-```sfz
+```sfz-play
 // **********************************************************************
 // SFZ1 Pitch LFO Example
 //
@@ -21,7 +18,7 @@ Add to your own SFZ to spice up your instruments:
 <region> sample=*sine
 ```
 
-```sfz
+```sfz-play
 // **********************************************************************
 // SFZ2 Pitch LFO Example
 //
