@@ -11,11 +11,11 @@ Let's start with a simple hi-hat with closed hit, foot chik, half-open and open
 samples, with the latter two on the same key and degree of openness selected by
 MIDI CC 4 - the common hi-hat pedal assignment in electronic drum kits.
 
-```sfz
-<region>key=42 sample=hh_closed.wav
-<region>key=44 sample=hh_chik.wav
-<region>key=46 sample=hh_half_open.wav hicc4=63
-<region>key=46 sample=hh_open.wav locc4=64
+```sfz-play
+<region>key=42 sample=drums/hihat/hh_closed.ogg
+<region>key=44 sample=drums/hihat/hh_chik.ogg
+<region>key=46 sample=drums/hihat/hh_half_open.ogg hicc4=63
+<region>key=46 sample=drums/hihat/hh_open.ogg locc4=64
 ```
 
 ## Simple self-muting
@@ -29,14 +29,14 @@ Setting [off_mode] to normal and using [ampeg_release]
 or [off_time] to set the time it takes for the previous sample to fade out
 also helps this sound a bit more natural.
 
-```sfz
+```sfz-play
 <group>
 off_mode=normal
 ampeg_release=0.07
-<region>key=42 sample=hh_closed.wav group=1 off_by=1
-<region>key=44 sample=hh_chik.wav group=1 off_by=1
-<region>key=46 sample=hh_half_open.wav hicc4=63 group=1 off_by=1
-<region>key=46 sample=hh_open.wav locc4=64 group=1 off_by=1
+<region>key=42 sample=drums/hihat/hh_closed.ogg group=1 off_by=1
+<region>key=44 sample=drums/hihat/hh_chik.ogg group=1 off_by=1
+<region>key=46 sample=drums/hihat/hh_half_open.ogg hicc4=63 group=1 off_by=1
+<region>key=46 sample=drums/hihat/hh_open.ogg locc4=64 group=1 off_by=1
 ```
 
 ## Hierarchical self-muting
@@ -67,14 +67,14 @@ header are completely separate concepts - "group" for the remainder of this
 article refers to the opcode, not the header, though group headers are also used
 in the code examples.
 
-```sfz
+```sfz-play
 // Here are the hi-hat samples
 <group> off_mode=normal ampeg_release=0.07
 
-<region> key=42 sample=hh_closed.wav group=3 off_by=4
-<region> key=44 sample=hh_chik.wav group=4
-<region> key=46 sample=hh_half_open.wav hicc4=63 group=2 off_by=3
-<region> key=46 sample=hh_open.wav locc4=64 group=1 off_by=2
+<region> key=42 sample=drums/hihat/hh_closed.ogg group=3 off_by=4
+<region> key=44 sample=drums/hihat/hh_chik.ogg group=4
+<region> key=46 sample=drums/hihat/hh_half_open.ogg hicc4=63 group=2 off_by=3
+<region> key=46 sample=drums/hihat/hh_open.ogg locc4=64 group=1 off_by=2
 
 // The range which mutes open hi-hats - that is, everything except open
 <group> group=2 off_by=3 sample=*silence end=-1
@@ -120,15 +120,15 @@ MIDI that's supposed to be the cowbell note), we'd need to set up one more group
 and have that mute itself. It will also need to be muted by all other types of
 hi-hat hits, except for fully open hits.
 
-```sfz
+```sfz-play
 //Here are the hi-hat samples
 <group> off_mode=normal ampeg_release=0.07
 
-<region> key=42 sample=hh_closed.wav group=4 off_by=5
-<region> key=44 sample=hh_chik.wav group=5
-<region> key=46 sample=hh_half_open.wav hicc4=63 group=3 off_by=4
-<region> key=46 sample=hh_open.wav locc4=64 group=2 off_by=3
-<region> key=54 sample=hh_splash.wav group=1 off_by=1
+<region> key=42 sample=drums/hihat/hh_closed.ogg group=4 off_by=5
+<region> key=44 sample=drums/hihat/hh_chik.ogg group=5
+<region> key=46 sample=drums/hihat/hh_half_open.ogg hicc4=63 group=3 off_by=4
+<region> key=46 sample=drums/hihat/hh_open.ogg locc4=64 group=2 off_by=3
+<region> key=54 sample=drums/hihat/hh_splash.ogg group=1 off_by=1
 
 //The range which mutes foot splashes - everything except open and foot splash
 //Foot splash mutes itself, but this group does not include the foot splash key
@@ -174,15 +174,15 @@ in practice, unless playing unrealistically dense trap hi-hat patterns, because
 they don't ring very long anyway. Limiting the polyphony for the foot splash is
 not necessary at all, because it mutes itself.
 
-```sfz
+```sfz-play
 //Here are the hi-hat samples
 <group> off_mode=normal ampeg_release=0.07
 
-<region> key=42 sample=hh_closed.wav group=4 off_by=5
-<region> key=44 sample=hh_chik.wav group=5
-<region> key=46 sample=hh_half_open.wav hicc4=63 group=3 off_by=4 polyphony=3
-<region> key=46 sample=hh_open.wav locc4=64 group=2 off_by=3 polyphony=4
-<region> key=54 sample=hh_splash.wav group=1 off_by=1
+<region> key=42 sample=drums/hihat/hh_closed.ogg group=4 off_by=5
+<region> key=44 sample=drums/hihat/hh_chik.ogg group=5
+<region> key=46 sample=drums/hihat/hh_half_open.ogg hicc4=63 group=3 off_by=4 polyphony=3
+<region> key=46 sample=drums/hihat/hh_open.ogg locc4=64 group=2 off_by=3 polyphony=4
+<region> key=54 sample=drums/hihat/hh_splash.ogg group=1 off_by=1
 
 //The range which mutes foot splashes
 //All sounds except open mute foot splashes, but this group does not include the foot splash key
@@ -230,15 +230,15 @@ outside of the range where the open hi-hat sample would be triggered. This can b
 the hi-hat's [amplitude], and applying a [‹curve›] which will
 keep the amplitude at 100% unless the pedal is a good deal more closed than it was when the sample was triggered.
 
-```sfz
+```sfz-play
 //Here are the hi-hat samples
 <group> off_mode=normal ampeg_release=0.07
 
-<region> key=42 sample=hh_closed.wav group=4 off_by=5
-<region> key=44 sample=hh_chik.wav group=5
-<region> key=46 sample=hh_half_open.wav hicc4=63 group=3 off_by=4 amplitude_cc4=100 amplitude_curvecc4=21 amplitude_smoothcc4=150
-<region> key=46 sample=hh_open.wav locc4=64 group=2 off_by=3 amplitude_cc4=100 amplitude_curvecc4=21 amplitude_smoothcc4=150
-<region> key=54 sample=hh_splash.wav group=1 off_by=1
+<region> key=42 sample=drums/hihat/hh_closed.ogg group=4 off_by=5
+<region> key=44 sample=drums/hihat/hh_chik.ogg group=5
+<region> key=46 sample=drums/hihat/hh_half_open.ogg hicc4=63 group=3 off_by=4 amplitude_cc4=100 amplitude_curvecc4=21 amplitude_smoothcc4=150
+<region> key=46 sample=drums/hihat/hh_open.ogg locc4=64 group=2 off_by=3 amplitude_cc4=100 amplitude_curvecc4=21 amplitude_smoothcc4=150
+<region> key=54 sample=drums/hihat/hh_splash.ogg group=1 off_by=1
 
 <curve> curve_index=21
 v000=0.13
@@ -290,21 +290,21 @@ groups which have polyphony will also have to be multiplied by the same factor.
 Here is an example with close and overhead, with slightly longer fadeout times
 for the more distant overhead mics:
 
-```sfz
+```sfz-play
 //Here are the hi-hat samples
 <group>
 off_mode=normal
 
-<region> key=42 sample=hh_closed_close.wav group=4 off_by=5 ampeg_release=0.12
-<region> key=42 sample=hh_closed_oh.wav group=4 off_by=5 ampeg_release=0.2
-<region> key=44 sample=hh_chik_close.wav group=5 ampeg_release=0.12
-<region> key=44 sample=hh_chik_oh.wav group=5 ampeg_release=0.2
-<region> key=46 sample=hh_half_open_close.wav hicc4=63 group=3 off_by=4 polyphony=6 ampeg_release=0.12
-<region> key=46 sample=hh_half_open_oh.wav hicc4=63 group=3 off_by=4 polyphony=6 ampeg_release=0.2
-<region> key=46 sample=hh_open_close.wav locc4=64 group=2 off_by=3 polyphony=8 ampeg_release=0.12
-<region> key=46 sample=hh_open_oh.wav locc4=64 group=2 off_by=3 polyphony=8 ampeg_release=0.2
-<region> key=54 sample=hh_splash_close.wav group=1 off_by=1 ampeg_release=0.12
-<region> key=54 sample=hh_splash_oh.wav group=11 off_by=11 ampeg_release=0.2
+<region> key=42 sample=drums/hihat/hh_closed_close.ogg group=4 off_by=5 ampeg_release=0.12
+<region> key=42 sample=drums/hihat/hh_closed_oh.ogg group=4 off_by=5 ampeg_release=0.2
+<region> key=44 sample=drums/hihat/hh_chik_close.ogg group=5 ampeg_release=0.12
+<region> key=44 sample=drums/hihat/hh_chik_oh.ogg group=5 ampeg_release=0.2
+<region> key=46 sample=drums/hihat/hh_half_open_close.ogg hicc4=63 group=3 off_by=4 polyphony=6 ampeg_release=0.12
+<region> key=46 sample=drums/hihat/hh_half_open_oh.ogg hicc4=63 group=3 off_by=4 polyphony=6 ampeg_release=0.2
+<region> key=46 sample=drums/hihat/hh_open_close.ogg locc4=64 group=2 off_by=3 polyphony=8 ampeg_release=0.12
+<region> key=46 sample=drums/hihat/hh_open_oh.ogg locc4=64 group=2 off_by=3 polyphony=8 ampeg_release=0.2
+<region> key=54 sample=drums/hihat/hh_splash_close.ogg group=1 off_by=1 ampeg_release=0.12
+<region> key=54 sample=drums/hihat/hh_splash_oh.ogg group=11 off_by=11 ampeg_release=0.2
 
 //The range which mutes foot splashes for the close mic
 //All sounds except open mute foot splashes, but this group does not include the foot splash key
@@ -367,41 +367,41 @@ the overhead mics and no room mic to be created without breaking anything, as
 each mic's samples have separate groups. Having different polyphony numbers for
 different mics can result in an inconsistent sound, so it is not recommended.
 
-```sfz
+```sfz-play
 <group>
 off_mode=normal
 
 //Bow hits
 <region>
 key=51 group=30 off_by=33 polyphony=5 ampeg_release=0.3
-sample=ride_bow_oh.wav
+sample=drums/ride/ride_bow_oh.ogg
 <region>
 key=51 group=40 off_by=43 polyphony=5 ampeg_release=0.4
-sample=ride_bow_rm.wav
+sample=drums/ride/ride_bow_rm.ogg
 
 //Bell hits
 <region>
 key=53 group=31 off_by=33 polyphony=4 ampeg_release=0.3
-sample=ride_bell_oh.wav
+sample=drums/ride/ride_bell_oh.ogg
 <region>
 key=53 group=41 off_by=43 polyphony=4 ampeg_release=0.4
-sample=ride_bell_rm.wav
+sample=drums/ride/ride_bell_rm.ogg
 
 //Edge hits (crashes)
 <region>
 key=59 group=32 off_by=33 polyphony=6 ampeg_release=0.3
-sample=ride_edge_oh.wav
+sample=drums/ride/ride_edge_oh.ogg
 <region>
 key=59 group=42 off_by=43 polyphony=6 ampeg_release=0.4
-sample=ride_edge_rm.wav
+sample=drums/ride/ride_edge_rm.ogg
 
 //Edge chokes
 <region>
 key=71 ampeg_attack=0.15 group=33
-sample=ride_choke_oh.wav
+sample=drums/ride/ride_choke_oh.ogg
 <region>
 key=71 ampeg_attack=0.15 group=43
-sample=ride_choke_rm.wav
+sample=drums/ride/ride_choke_rm.ogg
 ```
 
 It is also possible to use [note_polyphony] here, which
@@ -420,41 +420,41 @@ is tracked separately for each MIDI note value.
 The above example modified to use note_polyphony instead of polyphony would look
 like this:
 
-```sfz
+```sfz-play
 <group>
 off_mode=normal
 
 //Bow hits
 <region>
 key=51 group=30 off_by=33 note_polyphony=5 ampeg_release=0.3
-sample=ride_bow_oh.wav
+sample=drums/ride/ride_bow_oh.ogg
 <region>
 key=51 group=40 off_by=43 note_polyphony=5 ampeg_release=0.4
-sample=ride_bow_rm.wav
+sample=drums/ride/ride_bow_rm.ogg
 
 //Bell hits
 <region>
 key=53 group=31 off_by=33 note_polyphony=4 ampeg_release=0.3
-sample=ride_bell_oh.wav
+sample=drums/ride/ride_bell_oh.ogg
 <region>
 key=53 group=41 off_by=43 note_polyphony=4 ampeg_release=0.4
-sample=ride_bell_rm.wav
+sample=drums/ride/ride_bell_rm.ogg
 
 //Edge hits (crashes)
 <region>
 key=59 group=32 off_by=33 note_polyphony=6 ampeg_release=0.3
-sample=ride_edge_oh.wav
+sample=drums/ride/ride_edge_oh.ogg
 <region>
 key=59 group=42 off_by=43 note_polyphony=6 ampeg_release=0.4
-sample=ride_edge_rm.wav
+sample=drums/ride/ride_edge_rm.ogg
 
 //Edge chokes
 <region>
 key=71 ampeg_attack=0.15 group=33
-sample=ride_choke_oh.wav
+sample=drums/ride/ride_choke_oh.ogg
 <region>
 key=71 ampeg_attack=0.15 group=43
-sample=ride_choke_rm.wav
+sample=drums/ride/ride_choke_rm.ogg
 ```
 
 
@@ -472,7 +472,7 @@ will build up the most and bell hits the least. Of course, it's not very possibl
 to modulate the buildup of a cymbal in the real world, but that doesn't mean it
 can't be useful in the sampled world.
 
-```sfz
+```sfz-play
 <group>
 off_mode=normal
 ampeg_release=0.1
@@ -481,31 +481,31 @@ ampeg_release=0.1
 <region>
 key=51 group=30 off_by=30
 ampeg_release_oncc100=5
-sample=ride_bow_oh.wav
+sample=drums/ride/ride_bow_oh.ogg
 <region>
 key=51 group=40 off_by=40
 ampeg_release_oncc100=5.7
-sample=ride_bow_rm.wav
+sample=drums/ride/ride_bow_rm.ogg
 
 //Bell hits
 <region>
 key=53 group=31 off_by=31
 ampeg_release_oncc100=3
-sample=ride_bell_oh.wav
+sample=drums/ride/ride_bell_oh.ogg
 <region>
 key=53 group=41 off_by=41
 ampeg_release_oncc100=3.5
-sample=ride_bell_rm.wav
+sample=drums/ride/ride_bell_rm.ogg
 
 //Edge hits (crashes)
 <region>
 key=59 group=32 off_by=32
 ampeg_release_oncc100=7
-sample=ride_edge_oh.wav
+sample=drums/ride/ride_edge_oh.ogg
 <region>
 key=59 group=42 off_by=42
 ampeg_release_oncc100=8
-sample=ride_edge_rm.wav
+sample=drums/ride/ride_edge_rm.ogg
 ```
 
 ## Deep-sampled hi-hat example

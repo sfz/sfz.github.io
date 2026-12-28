@@ -58,15 +58,15 @@ sample=..\Samples\close\c4_pp_rr3.wav
 Each engine can also support custom oscillators. For example, ARIA supports
 using this opcode for some basic synthesized sound waves such as:
 
-```sfz
-sample=*sine
-sample=*saw
-sample=*square
-sample=*triangle
-sample=*tri
-sample=*noise
-sample=*silence
+```sfz-play
+<region> sample=*sine
+<region> sample=*saw key=62
+<region> sample=*square key=64
+<region> sample=*triangle key=65
+<region> sample=*noise key=67
 ```
+
+The available oscillator types include `*sine`, `*saw`, `*square`, `*triangle` (or its alias `*tri`), `*noise`, and `*silence`.
 
 Tri is an alias for triangle. For cases where we don't want to actually play
 a sample but want a region to exist and be played

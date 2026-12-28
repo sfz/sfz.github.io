@@ -66,12 +66,12 @@ faster speed on top of it near the stir's peak, with half the duration
 of the base layer. We use ampeg_delay to delay the start of the second
 layer by the same amount, so the peaks of both layers align in time.
 
-```sfz
+```sfz-play
 <region>key=26 loop_mode=one_shot
-sample=snare_stir_speed_1.wav
+sample=drums/snare_stir/snare_stir_speed_1.ogg
 ampeg_attack=1.0 ampeg_decay=1.0 ampeg_sustain=0
 <region>key=26 loop_mode=one_shot
-sample=snare_stir_speed_3.wav
+sample=drums/snare_stir/snare_stir_speed_3.ogg
 ampeg_delay=0.5 ampeg_attack=0.5 ampeg_decay=0.5 ampeg_sustain=0
 ```
 
@@ -89,13 +89,13 @@ envelope durations. Extremely short stirs, lasting only a small fraction
 of a second, are obviously not going to sound realistic, so we can use
 a minimum value to prevent that. Let's use CC1 (standard mod wheel).
 
-```sfz
+```sfz-play
 <region>key=26 loop_mode=one_shot
-sample=snare_stir_speed_1.wav
+sample=drums/snare_stir/snare_stir_speed_1.ogg
 ampeg_attack=0.1 ampeg_decay=0.1 ampeg_sustain=0
 ampeg_attackcc1=0.4 ampeg_decaycc1=0.4
 <region>key=26 loop_mode=one_shot
-sample=snare_stir_speed_3.wav
+sample=drums/snare_stir/snare_stir_speed_3.ogg
 ampeg_delay=0.05 ampeg_attack=0.05 ampeg_decay=0.05 ampeg_sustain=0
 ampeg_delaycc1=0.25 ampeg_attackcc1=0.25 ampeg_decaycc1=0.25
 ```
@@ -111,13 +111,13 @@ so the peak will remain aligned at all values of the modulation
 parameter. The attack stage should generally be shorter than the hold
 stage.
 
-```sfz
+```sfz-play
 <region>key=26 loop_mode=one_shot
-sample=snare_stir_speed_1.wav
+sample=drums/snare_stir/snare_stir_speed_1.ogg
 ampeg_attack=0.05 ampeg_hold=0.05 ampeg_decay=0.1 ampeg_sustain=0
 ampeg_attackcc1=0.05 ampeg_holdcc1=0.35 ampeg_decaycc1=0.4
 <region>key=26 loop_mode=one_shot
-sample=snare_stir_speed_3.wav
+sample=drums/snare_stir/snare_stir_speed_3.ogg
 ampeg_delay=0.05 ampeg_attack=0.05 ampeg_decay=0.05 ampeg_sustain=0
 ampeg_delaycc1=0.25 ampeg_attackcc1=0.25 ampeg_decaycc1=0.25
 ```
@@ -133,14 +133,14 @@ with linear envelopes. Changing the envelope curves accomplishes this,
 though the initial attack envelope of the base layer can remain
 linear. The below values seem like a decent start.
 
-```sfz
+```sfz-play
 <region>key=26 loop_mode=one_shot
-sample=snare_stir_speed_1.wav
+sample=drums/snare_stir/snare_stir_speed_1.ogg
 ampeg_attack=0.05 ampeg_hold=0.05 ampeg_decay=0.1 ampeg_sustain=0
 ampeg_attackcc1=0.05 ampeg_holdcc1=0.35 ampeg_decaycc1=0.4
 ampeg_attack_shape=0.0 ampeg_decay_shape=-1.4
 <region>key=26 loop_mode=one_shot
-sample=snare_stir_speed_3.wav
+sample=drums/snare_stir/snare_stir_speed_3.ogg
 ampeg_delay=0.05 ampeg_attack=0.05 ampeg_decay=0.05 ampeg_sustain=0
 ampeg_delaycc1=0.25 ampeg_attackcc1=0.25 ampeg_decaycc1=0.25
 ampeg_attack_shape=3.5 ampeg_decay_shape=-1.4
@@ -162,38 +162,38 @@ currently possible to do this. It's possible to work around this by crossfading
 sharp-envelope and flat-envelope regions, or use locc/hicc to select between
 several pre-baked [envelope shapes][5]. Here's an example of the latter method.
 
-```sfz
+```sfz-play
 <group>key=26 loop_mode=one_shot
 
 <region>hicc100=42
-sample=snare_stir_speed_1.wav
+sample=drums/snare_stir/snare_stir_speed_1.ogg
 ampeg_attack=0.05 ampeg_hold=0.05 ampeg_decay=0.1 ampeg_sustain=0
 ampeg_attackcc1=0.05 ampeg_holdcc1=0.35 ampeg_decaycc1=0.4
 ampeg_attack_shape=0.0 ampeg_decay_shape=0.0
 <region>hicc100=42
-sample=snare_stir_speed_3.wav
+sample=drums/snare_stir/snare_stir_speed_3.ogg
 ampeg_delay=0.05 ampeg_attack=0.05 ampeg_decay=0.05 ampeg_sustain=0
 ampeg_delaycc1=0.25 ampeg_attackcc1=0.25 ampeg_decaycc1=0.25
 ampeg_attack_shape=0.0 ampeg_decay_shape=0.0
 
 <region>locc100=43 hicc100=86
-sample=snare_stir_speed_1.wav
+sample=drums/snare_stir/snare_stir_speed_1.ogg
 ampeg_attack=0.05 ampeg_hold=0.05 ampeg_decay=0.1 ampeg_sustain=0
 ampeg_attackcc1=0.05 ampeg_holdcc1=0.35 ampeg_decaycc1=0.4
 ampeg_attack_shape=0.0 ampeg_decay_shape=-1.4
 <region>locc100=43 hicc100=86
-sample=snare_stir_speed_3.wav
+sample=drums/snare_stir/snare_stir_speed_3.ogg
 ampeg_delay=0.05 ampeg_attack=0.05 ampeg_decay=0.05 ampeg_sustain=0
 ampeg_delaycc1=0.25 ampeg_attackcc1=0.25 ampeg_decaycc1=0.25
 ampeg_attack_shape=3.5 ampeg_decay_shape=-1.4
 
 <region>locc100=87
-sample=snare_stir_speed_1.wav
+sample=drums/snare_stir/snare_stir_speed_1.ogg
 ampeg_attack=0.05 ampeg_hold=0.05 ampeg_decay=0.1 ampeg_sustain=0
 ampeg_attackcc1=0.05 ampeg_holdcc1=0.35 ampeg_decaycc1=0.4
 ampeg_attack_shape=0.0 ampeg_decay_shape=-3.5
 <region>locc100=87
-sample=snare_stir_speed_3.wav
+sample=drums/snare_stir/snare_stir_speed_3.ogg
 ampeg_delay=0.05 ampeg_attack=0.05 ampeg_decay=0.05 ampeg_sustain=0
 ampeg_delaycc1=0.25 ampeg_attackcc1=0.25 ampeg_decaycc1=0.25
 ampeg_attack_shape=5.2 ampeg_decay_shape=-3.5
@@ -208,8 +208,8 @@ to trigger short ornaments which will add a brief extra sound to the
 stir, thus emulating a momentary acceleration of the brush. We can use
 one of the higher stir speeds for this.
 
-```sfz
-<group>key=27 loop_mode=one_shot sample=snare_stir_speed_2.wav
+```sfz-play
+<group>key=27 loop_mode=one_shot sample=drums/snare_stir/snare_stir_speed_2.ogg
 ampeg_attack=0.05 ampeg_decay=0.05 ampeg_sustain=0
 ampeg_attackcc1=0.2 ampeg_decaycc1=0.2
 
@@ -231,38 +231,38 @@ short, aggressive stirs, or added on top of basic stirs to create more complex
 patterns. The difference in the SFZ here is that the attack curve shape can be applied to
 the attack portion as well, and there is no hold stage in the envelope.
 
-```sfz
+```sfz-play
 <group>key=28 loop_mode=one_shot
 
 <region>hicc100=42
-sample=snare_stir_speed_2.wav
+sample=drums/snare_stir/snare_stir_speed_2.ogg
 ampeg_attack=0.05 ampeg_decay=0.1 ampeg_sustain=0
 ampeg_attackcc1=0.05 ampeg_decaycc1=0.4
 ampeg_attack_shape=0.0 ampeg_decay_shape=0.0
 <region>hicc100=42
-sample=snare_stir_speed_4.wav
+sample=drums/snare_stir/snare_stir_speed_4.ogg
 ampeg_attack=0.05 ampeg_decay=0.05 ampeg_sustain=0
 ampeg_attackcc1=0.05 ampeg_decaycc1=0.2
 ampeg_attack_shape=0.0 ampeg_decay_shape=0.0
 
 <region>locc100=43 hicc100=86
-sample=snare_stir_speed_2.wav
+sample=drums/snare_stir/snare_stir_speed_2.ogg
 ampeg_attack=0.05 ampeg_decay=0.1 ampeg_sustain=0
 ampeg_attackcc1=0.05 ampeg_decaycc1=0.4
 ampeg_attack_shape=3.5 ampeg_decay_shape=-1.4
 <region>locc100=43 hicc100=86
-sample=snare_stir_speed_4.wav
+sample=drums/snare_stir/snare_stir_speed_4.ogg
 ampeg_attack=0.05 ampeg_decay=0.05 ampeg_sustain=0
 ampeg_attackcc1=0.05 ampeg_decaycc1=0.2
 ampeg_attack_shape=3.5 ampeg_decay_shape=-1.4
 
 <region>locc100=87
-sample=snare_stir_speed_2.wav
+sample=drums/snare_stir/snare_stir_speed_2.ogg
 ampeg_attack=0.05 ampeg_decay=0.1 ampeg_sustain=0
 ampeg_attackcc1=0.05 ampeg_decaycc1=0.4
 ampeg_attack_shape=5.2 ampeg_decay_shape=-3.5
 <region>locc100=87
-sample=snare_stir_speed_4.wav
+sample=drums/snare_stir/snare_stir_speed_4.ogg
 ampeg_attack=0.05 ampeg_decay=0.05 ampeg_sustain=0
 ampeg_attackcc1=0.05 ampeg_decaycc1=0.2
 ampeg_attack_shape=5.2 ampeg_decay_shape=-3.5
@@ -288,52 +288,52 @@ out of the mute groups and can be layered on top of other sounds without muting 
 For a more sophisticated use of mute groups with other pieces of the drum kit,
 please see [cymbal muting][9].
 
-```sfz
+```sfz-play
 <global>loop_mode=one_shot off_mode=normal
 ampeg_release=0.1 ampeg_releasecc1=0.2
 
 <group>key=26
 
 <region>hicc100=42
-sample=snare_stir_speed_1.wav
+sample=drums/snare_stir/snare_stir_speed_1.ogg
 ampeg_attack=0.05 ampeg_hold=0.05 ampeg_decay=0.1 ampeg_sustain=0
 ampeg_attackcc1=0.05 ampeg_holdcc1=0.35 ampeg_decaycc1=0.4
 ampeg_attack_shape=0.0 ampeg_decay_shape=0.0
 group=1 off_by=1
 <region>hicc100=42
-sample=snare_stir_speed_3.wav
+sample=drums/snare_stir/snare_stir_speed_3.ogg
 ampeg_delay=0.05 ampeg_attack=0.05 ampeg_decay=0.05 ampeg_sustain=0
 ampeg_delaycc1=0.25 ampeg_attackcc1=0.25 ampeg_decaycc1=0.25
 ampeg_attack_shape=0.0 ampeg_decay_shape=0.0
 group=2 off_by=2
 
 <region>locc100=43 hicc100=86
-sample=snare_stir_speed_1.wav
+sample=drums/snare_stir/snare_stir_speed_1.ogg
 ampeg_attack=0.05 ampeg_hold=0.05 ampeg_decay=0.1 ampeg_sustain=0
 ampeg_attackcc1=0.05 ampeg_holdcc1=0.35 ampeg_decaycc1=0.4
 ampeg_attack_shape=0.0 ampeg_decay_shape=-1.4
 group=1 off_by=1
 <region>locc100=43 hicc100=86
-sample=snare_stir_speed_3.wav
+sample=drums/snare_stir/snare_stir_speed_3.ogg
 ampeg_delay=0.05 ampeg_attack=0.05 ampeg_decay=0.05 ampeg_sustain=0
 ampeg_delaycc1=0.25 ampeg_attackcc1=0.25 ampeg_decaycc1=0.25
 ampeg_attack_shape=3.5 ampeg_decay_shape=-1.4
 group=2 off_by=2
 
 <region>locc100=87
-sample=snare_stir_speed_1.wav
+sample=drums/snare_stir/snare_stir_speed_1.ogg
 ampeg_attack=0.05 ampeg_hold=0.05 ampeg_decay=0.1 ampeg_sustain=0
 ampeg_attackcc1=0.05 ampeg_holdcc1=0.35 ampeg_decaycc1=0.4
 ampeg_attack_shape=0.0 ampeg_decay_shape=-3.5
 group=1 off_by=1
 <region>locc100=87
-sample=snare_stir_speed_3.wav
+sample=drums/snare_stir/snare_stir_speed_3.ogg
 ampeg_delay=0.05 ampeg_attack=0.05 ampeg_decay=0.05 ampeg_sustain=0
 ampeg_delaycc1=0.25 ampeg_attackcc1=0.25 ampeg_decaycc1=0.25
 ampeg_attack_shape=5.2 ampeg_decay_shape=-3.5
 group=2 off_by=2
 
-<group>key=27 sample=snare_stir_speed_2.wav
+<group>key=27 sample=drums/snare_stir/snare_stir_speed_2.ogg
 ampeg_attack=0.05 ampeg_decay=0.05 ampeg_sustain=0
 ampeg_attackcc1=0.2 ampeg_decaycc1=0.2
 
@@ -349,39 +349,39 @@ ampeg_attack_shape=5.2 ampeg_decay_shape=-3.5
 <group>key=28
 
 <region>hicc100=42
-sample=snare_stir_speed_2.wav
+sample=drums/snare_stir/snare_stir_speed_2.ogg
 ampeg_attack=0.05 ampeg_decay=0.1 ampeg_sustain=0
 ampeg_attackcc1=0.05 ampeg_decaycc1=0.4
 ampeg_attack_shape=0.0 ampeg_decay_shape=0.0
 group=1 off_by=1
 <region>hicc100=42
-sample=snare_stir_speed_4.wav
+sample=drums/snare_stir/snare_stir_speed_4.ogg
 ampeg_attack=0.05 ampeg_decay=0.05 ampeg_sustain=0
 ampeg_attackcc1=0.05 ampeg_decaycc1=0.2
 ampeg_attack_shape=0.0 ampeg_decay_shape=0.0
 group=2 off_by=2
 
 <region>locc100=43 hicc100=86
-sample=snare_stir_speed_2.wav
+sample=drums/snare_stir/snare_stir_speed_2.ogg
 ampeg_attack=0.05 ampeg_decay=0.1 ampeg_sustain=0
 ampeg_attackcc1=0.05 ampeg_decaycc1=0.4
 ampeg_attack_shape=3.5 ampeg_decay_shape=-1.4
 group=1 off_by=1
 <region>locc100=43 hicc100=86
-sample=snare_stir_speed_4.wav
+sample=drums/snare_stir/snare_stir_speed_4.ogg
 ampeg_attack=0.05 ampeg_decay=0.05 ampeg_sustain=0
 ampeg_attackcc1=0.05 ampeg_decaycc1=0.2
 ampeg_attack_shape=3.5 ampeg_decay_shape=-1.4
 group=2 off_by=2
 
 <region>locc100=87
-sample=snare_stir_speed_2.wav
+sample=drums/snare_stir/snare_stir_speed_2.ogg
 ampeg_attack=0.05 ampeg_decay=0.1 ampeg_sustain=0
 ampeg_attackcc1=0.05 ampeg_decaycc1=0.4
 ampeg_attack_shape=5.2 ampeg_decay_shape=-3.5
 group=1 off_by=1
 <region>locc100=87
-sample=snare_stir_speed_4.wav
+sample=drums/snare_stir/snare_stir_speed_4.ogg
 ampeg_attack=0.05 ampeg_decay=0.05 ampeg_sustain=0
 ampeg_attackcc1=0.05 ampeg_decaycc1=0.2
 ampeg_attack_shape=5.2 ampeg_decay_shape=-3.5
@@ -410,12 +410,12 @@ at the beginning, looping or crossfading noisy samples is very easy as there are
 no phase issues. We also set the [loop_mode][3] opcode to continuous
 instead of the one_shot setting used in the earlier approach.
 
-```sfz
+```sfz-play
 <group>key=26 loop_mode=continuous ampeg_release=0.25
-<region>sample=snare_stir_speed_1.wav xfin_locc1=0 xfin_hicc1=31 xfout_locc1=32 xfout_hicc1=63
-<region>sample=snare_stir_speed_2.wav xfin_locc1=32 xfin_hicc1=63 xfout_locc1=64 xfout_hicc1=95
-<region>sample=snare_stir_speed_3.wav xfin_locc1=64 xfin_hicc1=95 xfout_locc1=96 xfout_hicc1=127
-<region>sample=snare_stir_speed_4.wav xfin_locc1=96 xfin_hicc1=127
+<region>sample=drums/snare_stir/snare_stir_speed_1.ogg xfin_locc1=0 xfin_hicc1=31 xfout_locc1=32 xfout_hicc1=63
+<region>sample=drums/snare_stir/snare_stir_speed_2.ogg xfin_locc1=32 xfin_hicc1=63 xfout_locc1=64 xfout_hicc1=95
+<region>sample=drums/snare_stir/snare_stir_speed_3.ogg xfin_locc1=64 xfin_hicc1=95 xfout_locc1=96 xfout_hicc1=127
+<region>sample=drums/snare_stir/snare_stir_speed_4.ogg xfin_locc1=96 xfin_hicc1=127
 ```
 
 In practice, this approach has proven more difficult to use, with it being easy

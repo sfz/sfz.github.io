@@ -19,11 +19,11 @@ example, additional voices, release noises, vibrato etc. A common example would
 be having a hi-hat with various degrees of openness sampled, all of those mapped
 to the same MIDI note, and hicc/locc used to define the ranges for which each
 degree of openness should play. A simpler example would be switching between
-sine, saw and noise waveforms:
+sine, saw and noise waveforms. Play a note and move the CC1 slider to switch between waveforms:
 
-```sfz
+```sfz-play
 <region>hicc1=63 sample=*sine
-<region>locc1=64 hicc=126 sample=*saw
+<region>locc1=64 hicc1=126 sample=*saw
 <region>locc1=127 sample=*noise
 ```
 

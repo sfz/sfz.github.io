@@ -9,7 +9,7 @@ Used under the ‹[control]› header.
 
 ## Examples
 
-```sfz
+```sfz-play
 <control> set_hdcc16=0.5
 <master> amplitude_oncc16=100
 <region> sample=*sine

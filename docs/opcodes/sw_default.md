@@ -10,7 +10,9 @@ used to select an articulation.
 
 ## Example
 
-```sfz
+Try playing the keyswitch notes (36, 38, 40) to change the oscillator type, then play the notes above to hear the selected waveform:
+
+```sfz-play
 // **********************************************************************
 // A Keyswitching Example
 //

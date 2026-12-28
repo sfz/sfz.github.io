@@ -27,9 +27,9 @@ the switch is held down. This makes `sw_last` a good choice for keyswitching
 articulations which are often used for many notes in a row,
 such as sustain or staccato.
 An example of using `sw_last` to select oscillator waves, with [sw_default]
-used to set the sine to default as well.
+used to set the sine to default as well. Try pressing the keyswitch notes (36, 38, 40) to change the waveform, then play the notes above:
 
-```sfz
+```sfz-play
 // **********************************************************************
 // A Keyswitching Example
 //

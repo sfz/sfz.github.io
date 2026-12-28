@@ -6,7 +6,7 @@ When 1, causes envelope segment durations and levels to be recalculated when a M
 
 ## Examples
 
-```sfz
+```sfz-play
 <region>
 sample=*saw
 

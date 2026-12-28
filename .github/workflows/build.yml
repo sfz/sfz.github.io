@@ -1,8 +1,17 @@
 name: Deploy site
-on: [push]
+on:
+  push:
+  pull_request:
+    types: [opened, synchronize, reopened, closed]
+
+permissions:
+  contents: write
+  pull-requests: write
+
 jobs:
   deploy:
     name: Linux Ubuntu 22.04
+    if: github.event_name != 'pull_request' || github.event.action != 'closed'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -30,6 +39,17 @@ jobs:
         run: poetry run python3 scripts/recreate_symlinks.py
       - name: Build site
         run: poetry run mkdocs build
+      - name: Clean www branch (preserve previews)
+        if: github.ref_name == 'source' && github.event_name != 'pull_request'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git fetch origin www:www --depth=1
+          git checkout www
+          find . -mindepth 1 -maxdepth 1 ! -name '.git' ! -name 'previews' -exec rm -rf {} +
+          git add -A
+          git commit -m "Clean www branch (preserve previews)" --allow-empty
+          git push origin www
       - name: Upload to GitHub pages
         if: github.ref_name == 'source' && github.event_name != 'pull_request'
         uses: peaceiris/actions-gh-pages@v3
@@ -37,4 +57,49 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_branch: www
           publish_dir: ./_site
-          force_orphan: true
+          keep_files: true
+      - name: Deploy PR preview
+        if: github.event_name == 'pull_request'
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: www
+          publish_dir: ./_site
+          destination_dir: previews/pr-${{ github.event.pull_request.number }}
+          keep_files: true
+      - name: Comment PR with preview link
+        if: github.event_name == 'pull_request'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            github.rest.issues.createComment({
+              issue_number: context.payload.pull_request.number,
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              body: (() => {
+                const owner = context.repo.owner;
+                const repo = context.repo.repo;
+                const base = repo === owner + '.github.io'
+                  ? 'https://' + owner + '.github.io/'
+                  : 'https://' + owner + '.github.io/' + repo + '/';
+                return '📖 Preview: ' + base + 'previews/pr-' + context.payload.pull_request.number + '/';
+              })()
+            })
+
+  cleanup:
+    name: Clean up PR preview
+    if: github.event_name == 'pull_request' && github.event.action == 'closed'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout www branch
+        uses: actions/checkout@v4
+        with:
+          ref: www
+      - name: Remove PR preview directory
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          rm -rf previews/pr-${{ github.event.pull_request.number }}
+          git add -A previews/
+          git commit -m "Remove preview for PR #${{ github.event.pull_request.number }}" || true
+          git push origin www
