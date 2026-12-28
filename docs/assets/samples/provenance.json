@@ -62,7 +62,7 @@
       "library_name": "Swirly Drums",
       "license": "CC0 1.0 Universal",
       "output_path": "assets/samples/drums/toms/rack_tom.ogg",
-      "source_file": "tom_floor/tom_floor_vl1_rr1.wav"
+      "source_file": "tom_floor/tom_floor_vl4_rr1.wav"
     },
     "Rimshot.wav": {
       "doc_filename": "Rimshot.wav",
@@ -86,7 +86,7 @@
       "library_name": "Swirly Drums",
       "license": "CC0 1.0 Universal",
       "output_path": "assets/samples/drums/hihat/hh_closed.ogg",
-      "source_file": "hat_closed/hh_closed_vl1_rr1.wav"
+      "source_file": "hat_closed/hh_closed_vl4_rr1.wav"
     },
     "crash.wav": {
       "doc_filename": "crash.wav",
@@ -94,7 +94,7 @@
       "library_name": "Swirly Drums",
       "license": "CC0 1.0 Universal",
       "output_path": "assets/samples/drums/crash/crash.ogg",
-      "source_file": "crash/crash_vl1_rr1.wav"
+      "source_file": "crash/crash_vl4_rr1.wav"
     },
     "crash_vl1_rr1.wav": {
       "doc_filename": "crash_vl1_rr1.wav",
@@ -230,7 +230,7 @@
       "library_name": "Swirly Drums",
       "license": "CC0 1.0 Universal",
       "output_path": "assets/samples/drums/hihat/hh_chik.ogg",
-      "source_file": "hat_foot/hh_foot_vl1_rr1.wav"
+      "source_file": "hat_foot/hh_foot_vl4_rr1.wav"
     },
     "hh_chik_close.wav": {
       "doc_filename": "hh_chik_close.wav",
@@ -238,7 +238,7 @@
       "library_name": "Swirly Drums",
       "license": "CC0 1.0 Universal",
       "output_path": "assets/samples/drums/hihat/hh_chik_close.ogg",
-      "source_file": "hat_foot/hh_foot_vl1_rr1.wav"
+      "source_file": "hat_foot/hh_foot_vl4_rr1.wav"
     },
     "hh_chik_oh.wav": {
       "doc_filename": "hh_chik_oh.wav",
@@ -246,7 +246,7 @@
       "library_name": "Swirly Drums",
       "license": "CC0 1.0 Universal",
       "output_path": "assets/samples/drums/hihat/hh_chik_oh.ogg",
-      "source_file": "hat_foot/hh_foot_vl1_rr1.wav"
+      "source_file": "hat_foot/hh_foot_vl4_rr1.wav"
     },
     "hh_chik_vl1_rr1.wav": {
       "doc_filename": "hh_chik_vl1_rr1.wav",
@@ -382,7 +382,7 @@
       "library_name": "Swirly Drums",
       "license": "CC0 1.0 Universal",
       "output_path": "assets/samples/drums/hihat/hh_closed.ogg",
-      "source_file": "hat_closed/hh_closed_vl1_rr1.wav"
+      "source_file": "hat_closed/hh_closed_vl4_rr1.wav"
     },
     "hh_closed_close.wav": {
       "doc_filename": "hh_closed_close.wav",
@@ -390,7 +390,7 @@
       "library_name": "Swirly Drums",
       "license": "CC0 1.0 Universal",
       "output_path": "assets/samples/drums/hihat/hh_closed_close.ogg",
-      "source_file": "hat_closed/hh_closed_vl1_rr1.wav"
+      "source_file": "hat_closed/hh_closed_vl4_rr1.wav"
     },
     "hh_closed_oh.wav": {
       "doc_filename": "hh_closed_oh.wav",
@@ -398,7 +398,7 @@
       "library_name": "Swirly Drums",
       "license": "CC0 1.0 Universal",
       "output_path": "assets/samples/drums/hihat/hh_closed_oh.ogg",
-      "source_file": "hat_closed/hh_closed_vl1_rr1.wav"
+      "source_file": "hat_closed/hh_closed_vl4_rr1.wav"
     },
     "hh_closed_vl1_rr1.wav": {
       "doc_filename": "hh_closed_vl1_rr1.wav",
@@ -534,7 +534,7 @@
       "library_name": "Swirly Drums",
       "license": "CC0 1.0 Universal",
       "output_path": "assets/samples/drums/hihat/hh_half_open.ogg",
-      "source_file": "hat_half/hh_half_vl1_rr1.wav"
+      "source_file": "hat_half/hh_half_vl4_rr1.wav"
     },
     "hh_half_open_close.wav": {
       "doc_filename": "hh_half_open_close.wav",
@@ -542,7 +542,7 @@
       "library_name": "Swirly Drums",
       "license": "CC0 1.0 Universal",
       "output_path": "assets/samples/drums/hihat/hh_half_open_close.ogg",
-      "source_file": "hat_half/hh_half_vl1_rr1.wav"
+      "source_file": "hat_half/hh_half_vl4_rr1.wav"
     },
     "hh_half_open_oh.wav": {
       "doc_filename": "hh_half_open_oh.wav",
@@ -550,7 +550,7 @@
       "library_name": "Swirly Drums",
       "license": "CC0 1.0 Universal",
       "output_path": "assets/samples/drums/hihat/hh_half_open_oh.ogg",
-      "source_file": "hat_half/hh_half_vl1_rr1.wav"
+      "source_file": "hat_half/hh_half_vl4_rr1.wav"
     },
     "hh_half_open_vl1_rr1.wav": {
       "doc_filename": "hh_half_open_vl1_rr1.wav",
@@ -686,7 +686,7 @@
       "library_name": "Swirly Drums",
       "license": "CC0 1.0 Universal",
       "output_path": "assets/samples/drums/hihat/hh_open.ogg",
-      "source_file": "hat_open/hh_open_vl1_rr1.wav"
+      "source_file": "hat_open/hh_open_vl4_rr1.wav"
     },
     "hh_open_close.wav": {
       "doc_filename": "hh_open_close.wav",
@@ -694,7 +694,7 @@
       "library_name": "Swirly Drums",
       "license": "CC0 1.0 Universal",
       "output_path": "assets/samples/drums/hihat/hh_open_close.ogg",
-      "source_file": "hat_open/hh_open_vl1_rr1.wav"
+      "source_file": "hat_open/hh_open_vl4_rr1.wav"
     },
     "hh_open_oh.wav": {
       "doc_filename": "hh_open_oh.wav",
@@ -702,7 +702,7 @@
       "library_name": "Swirly Drums",
       "license": "CC0 1.0 Universal",
       "output_path": "assets/samples/drums/hihat/hh_open_oh.ogg",
-      "source_file": "hat_open/hh_open_vl1_rr1.wav"
+      "source_file": "hat_open/hh_open_vl4_rr1.wav"
     },
     "hh_open_vl1_rr1.wav": {
       "doc_filename": "hh_open_vl1_rr1.wav",
@@ -838,7 +838,7 @@
       "library_name": "Swirly Drums",
       "license": "CC0 1.0 Universal",
       "output_path": "assets/samples/drums/hihat/hh_splash.ogg",
-      "source_file": "hat_footsplash/hh_footsplash_vl1_rr1.wav"
+      "source_file": "hat_footsplash/hh_footsplash_vl4_rr1.wav"
     },
     "hh_splash_close.wav": {
       "doc_filename": "hh_splash_close.wav",
@@ -846,7 +846,7 @@
       "library_name": "Swirly Drums",
       "license": "CC0 1.0 Universal",
       "output_path": "assets/samples/drums/hihat/hh_splash_close.ogg",
-      "source_file": "hat_footsplash/hh_footsplash_vl1_rr1.wav"
+      "source_file": "hat_footsplash/hh_footsplash_vl4_rr1.wav"
     },
     "hh_splash_oh.wav": {
       "doc_filename": "hh_splash_oh.wav",
@@ -854,7 +854,7 @@
       "library_name": "Swirly Drums",
       "license": "CC0 1.0 Universal",
       "output_path": "assets/samples/drums/hihat/hh_splash_oh.ogg",
-      "source_file": "hat_footsplash/hh_footsplash_vl1_rr1.wav"
+      "source_file": "hat_footsplash/hh_footsplash_vl4_rr1.wav"
     },
     "hh_splash_vl1_rr1.wav": {
       "doc_filename": "hh_splash_vl1_rr1.wav",
@@ -990,7 +990,7 @@
       "library_name": "Swirly Drums",
       "license": "CC0 1.0 Universal",
       "output_path": "assets/samples/drums/kick/kick.ogg",
-      "source_file": "marching_kick/marching_kick_vl1_rr1_beater.wav"
+      "source_file": "marching_kick/marching_kick_vl4_rr1_beater.wav"
     },
     "kick_vl1.wav": {
       "doc_filename": "kick_vl1.wav",
@@ -1158,7 +1158,7 @@
       "library_name": "Swirly Drums",
       "license": "CC0 1.0 Universal",
       "output_path": "assets/samples/drums/ride/ride_bell.ogg",
-      "source_file": "ride/ride_vl1_rr1.wav"
+      "source_file": "ride/ride_vl4_rr1.wav"
     },
     "ride_bell_oh.wav": {
       "doc_filename": "ride_bell_oh.wav",
@@ -1166,7 +1166,7 @@
       "library_name": "Swirly Drums",
       "license": "CC0 1.0 Universal",
       "output_path": "assets/samples/drums/ride/ride_bell_oh.ogg",
-      "source_file": "ride/ride_vl1_rr1.wav"
+      "source_file": "ride/ride_vl4_rr1.wav"
     },
     "ride_bell_rm.wav": {
       "doc_filename": "ride_bell_rm.wav",
@@ -1174,7 +1174,7 @@
       "library_name": "Swirly Drums",
       "license": "CC0 1.0 Universal",
       "output_path": "assets/samples/drums/ride/ride_bell_rm.ogg",
-      "source_file": "ride/ride_vl1_rr1.wav"
+      "source_file": "ride/ride_vl4_rr1.wav"
     },
     "ride_bow.wav": {
       "doc_filename": "ride_bow.wav",
@@ -1182,7 +1182,7 @@
       "library_name": "Swirly Drums",
       "license": "CC0 1.0 Universal",
       "output_path": "assets/samples/drums/ride/ride_bow.ogg",
-      "source_file": "ride/ride_vl1_rr1.wav"
+      "source_file": "ride/ride_vl4_rr1.wav"
     },
     "ride_bow_oh.wav": {
       "doc_filename": "ride_bow_oh.wav",
@@ -1190,7 +1190,7 @@
       "library_name": "Swirly Drums",
       "license": "CC0 1.0 Universal",
       "output_path": "assets/samples/drums/ride/ride_bow_oh.ogg",
-      "source_file": "ride/ride_vl1_rr1.wav"
+      "source_file": "ride/ride_vl4_rr1.wav"
     },
     "ride_bow_rm.wav": {
       "doc_filename": "ride_bow_rm.wav",
@@ -1198,7 +1198,7 @@
       "library_name": "Swirly Drums",
       "license": "CC0 1.0 Universal",
       "output_path": "assets/samples/drums/ride/ride_bow_rm.ogg",
-      "source_file": "ride/ride_vl1_rr1.wav"
+      "source_file": "ride/ride_vl4_rr1.wav"
     },
     "ride_choke_oh.wav": {
       "doc_filename": "ride_choke_oh.wav",
@@ -1206,7 +1206,7 @@
       "library_name": "Swirly Drums",
       "license": "CC0 1.0 Universal",
       "output_path": "assets/samples/drums/ride/ride_choke_oh.ogg",
-      "source_file": "ride/ride_vl1_rr1.wav"
+      "source_file": "ride/ride_vl4_rr1.wav"
     },
     "ride_choke_rm.wav": {
       "doc_filename": "ride_choke_rm.wav",
@@ -1214,7 +1214,7 @@
       "library_name": "Swirly Drums",
       "license": "CC0 1.0 Universal",
       "output_path": "assets/samples/drums/ride/ride_choke_rm.ogg",
-      "source_file": "ride/ride_vl1_rr1.wav"
+      "source_file": "ride/ride_vl4_rr1.wav"
     },
     "ride_edge_oh.wav": {
       "doc_filename": "ride_edge_oh.wav",
@@ -1222,7 +1222,7 @@
       "library_name": "Swirly Drums",
       "license": "CC0 1.0 Universal",
       "output_path": "assets/samples/drums/ride/ride_edge_oh.ogg",
-      "source_file": "ride/ride_vl1_rr1.wav"
+      "source_file": "ride/ride_vl4_rr1.wav"
     },
     "ride_edge_rm.wav": {
       "doc_filename": "ride_edge_rm.wav",
@@ -1230,7 +1230,7 @@
       "library_name": "Swirly Drums",
       "license": "CC0 1.0 Universal",
       "output_path": "assets/samples/drums/ride/ride_edge_rm.ogg",
-      "source_file": "ride/ride_vl1_rr1.wav"
+      "source_file": "ride/ride_vl4_rr1.wav"
     },
     "ride_vl1_rr1.wav": {
       "doc_filename": "ride_vl1_rr1.wav",
@@ -1366,7 +1366,7 @@
       "library_name": "Swirly Drums",
       "license": "CC0 1.0 Universal",
       "output_path": "assets/samples/drums/snare/snare.ogg",
-      "source_file": "snare_main/snare_hit_vl1_rr1_top.wav"
+      "source_file": "snare_main/snare_hit_vl4_rr1_top.wav"
     },
     "snare1.wav": {
       "doc_filename": "snare1.wav",
@@ -1374,7 +1374,7 @@
       "library_name": "Swirly Drums",
       "license": "CC0 1.0 Universal",
       "output_path": "assets/samples/drums/snare/snare1.ogg",
-      "source_file": "snare_main/snare_hit_vl1_rr1_top.wav"
+      "source_file": "snare_main/snare_hit_vl4_rr1_top.wav"
     },
     "snare2.wav": {
       "doc_filename": "snare2.wav",
@@ -1382,7 +1382,7 @@
       "library_name": "Swirly Drums",
       "license": "CC0 1.0 Universal",
       "output_path": "assets/samples/drums/snare/snare2.ogg",
-      "source_file": "snare_main/snare_hit_vl1_rr2_top.wav"
+      "source_file": "snare_main/snare_hit_vl4_rr2_top.wav"
     },
     "snare_stir_speed_1.wav": {
       "doc_filename": "snare_stir_speed_1.wav",
@@ -1678,7 +1678,7 @@
       "library_name": "Swirly Drums",
       "license": "CC0 1.0 Universal",
       "output_path": "assets/samples/drums/splash/splash.ogg",
-      "source_file": "splash/splash_vl1_rr1.wav"
+      "source_file": "splash/splash_vl4_rr1.wav"
     },
     "splash_vl1_rr1.wav": {
       "doc_filename": "splash_vl1_rr1.wav",
