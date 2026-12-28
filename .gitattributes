@@ -9,7 +9,9 @@
 *.ico binary
 *.jpg binary
 *.mp3 binary
+*.ogg binary
 *.png binary
+*.wav binary
 
 # Fonts
 *.eot binary
